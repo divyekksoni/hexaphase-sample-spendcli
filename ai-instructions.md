@@ -12,7 +12,7 @@
 | Project name | SpendCLI |
 | One-line goal | A command-line tool to log personal expenses and see monthly summaries. |
 | Target users | Developers and terminal users who want fast, offline expense tracking |
-| Tech stack | *(decided in 2-Analysis; leave blank until then)* |
+| Tech stack | Python 3, standard library only (storage: TBD in 2-Analysis) |
 | Hexaphase mode | Lite (single notes.md per phase) |
 | Project Owner | Divyek Soni |
 | Repository | https://github.com/divyekksoni/hexaphase-sample-spendcli |

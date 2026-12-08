@@ -9,10 +9,10 @@
 
 | Field | Value |
 |---|---|
-| Current phase | 1 – Planning |
+| Current phase | 2 – Analysis |
 | Overall status | 🟢 On track |
-| Current milestone | M1: Planning deliverables ready for Gate 1 review |
-| Last updated | 2026-11-12 |
+| Current milestone | M2: Analysis (language, storage, risks) |
+| Last updated | 2026-11-16 |
 
 ---
 
@@ -20,8 +20,8 @@
 
 | # | Phase | Status | Gate approved by | Date |
 |---|---|---|---|---|
-| 1 | Planning | ⏳ In progress | | |
-| 2 | Analysis | ⬜ Not started | | |
+| 1 | Planning | ✅ Gate approved | Divyek Soni | 2026-11-16 |
+| 2 | Analysis | ⏳ In progress | | |
 | 3 | Design | ⬜ Not started | | |
 | 4 | Coding | ⬜ Not started | | |
 | 5 | Testing | ⬜ Not started | | |
@@ -51,10 +51,18 @@ Record every significant decision, especially changes to an earlier phase.
 | 2026-11-12 | `spend add --date YYYY-MM-DD`, defaulting to today | Allows logging past expenses at low cost | 1 |
 | 2026-11-12 | Fixed category list: food, transport, bills, shopping, other | Rejects typos and keeps summaries clean | 1 |
 | 2026-11-12 | Success metric: install to first expense in under 1 minute (NFR-02) | Owner's chosen MVP measure | 1 |
+| 2026-11-16 | Gate 1 (Planning) approved by owner | Planning deliverables reviewed | 1 |
+| 2026-11-16 | Defer two detail gaps to Phase 3 Design: `spend export` output target (stdout vs file; filters?) for US-04, and empty / unfiltered `spend list` behaviour for US-02 | Details of command behaviour, not scope; don't block Gate 1 | 1, 3 |
+| 2026-11-17 | Language: Python 3, standard library only | Stdlib covers all MVP stories with no dependencies; supports NFR-01/02 | 2 |
 
 ---
 
 ## Session Log  *(newest first)*
+
+### 2026-11-16: Gate 1 approved, Phase 2 Analysis started
+- **Changed:** Owner approved Gate 1. Updated `project-health.md` (phase, milestone, gates, decisions) and ticked the gate checklist in `1-Planning/README.md`.
+- **Next:** Phase 2 Analysis in `2-Analysis/notes.md`: language (Python or Node), storage format, risks with mitigations, record the stack in `ai-instructions.md`.
+- **Questions for owner:** Python or Node for SpendCLI?
 
 ### 2026-11-12: Phase 1 Planning deliverables
 - **Changed:** Owner answered the open planning questions (see Decisions Log). Updated `1-Planning/requirements.md` (US-01 now covers `--date` and the fixed categories, filter flags spelled out, NFR-01/02 added) and the success metric in `vision.md`. Created `1-Planning/scope.md` and `1-Planning/roadmap.md`.
